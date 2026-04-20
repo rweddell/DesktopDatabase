@@ -1,0 +1,191 @@
+.app {
+  display: flex;
+  height: 100vh;
+  overflow: hidden;
+}
+
+/* ── Sidebar ─────────────────────────────────────────────── */
+.sidebar {
+  width: 280px;
+  min-width: 280px;
+  background: #161b22;
+  border-right: 1px solid #30363d;
+  display: flex;
+  flex-direction: column;
+  padding: 16px;
+  gap: 16px;
+  overflow-y: auto;
+}
+
+.brand {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+}
+.brand h1 { font-size: 18px; font-weight: 700; color: #58a6ff; }
+.node-count { font-size: 12px; color: #8b949e; }
+
+/* ── Input panel ─────────────────────────────────────────── */
+.input-panel h2 {
+  font-size: 11px;
+  font-weight: 600;
+  color: #8b949e;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+  margin-bottom: 8px;
+}
+
+.input-panel textarea {
+  width: 100%;
+  background: #0d1117;
+  border: 1px solid #30363d;
+  border-radius: 6px;
+  color: #e1e4e8;
+  padding: 8px 10px;
+  font-size: 13px;
+  line-height: 1.5;
+  resize: vertical;
+  font-family: inherit;
+  transition: border-color 0.15s;
+}
+.input-panel textarea:focus {
+  outline: none;
+  border-color: #58a6ff;
+}
+
+.input-panel button {
+  width: 100%;
+  margin-top: 8px;
+  padding: 8px;
+  background: #238636;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 600;
+  transition: background 0.15s;
+}
+.input-panel button:hover:not(:disabled) { background: #2ea043; }
+.input-panel button:disabled { opacity: 0.45; cursor: not-allowed; }
+
+/* ── Feedback banners ────────────────────────────────────── */
+.error {
+  font-size: 12px;
+  color: #f85149;
+  background: #1f0f0e;
+  border: 1px solid #3d1a18;
+  padding: 8px 10px;
+  border-radius: 6px;
+}
+.status {
+  font-size: 12px;
+  color: #56d364;
+  background: #0e1c12;
+  border: 1px solid #1b3a22;
+  padding: 8px 10px;
+  border-radius: 6px;
+}
+
+/* ── Legend ──────────────────────────────────────────────── */
+.legend { margin-top: auto; }
+.legend-title {
+  font-size: 11px;
+  font-weight: 600;
+  color: #8b949e;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+  margin-bottom: 6px;
+}
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  color: #8b949e;
+  margin-bottom: 4px;
+}
+.legend-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+/* ── Graph area ──────────────────────────────────────────── */
+.graph-container {
+  flex: 1;
+  position: relative;
+  overflow: hidden;
+}
+
+.empty-state {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  color: #484f58;
+}
+.empty-state p { font-size: 14px; }
+.empty-hint { font-size: 12px; }
+
+/* ── Node detail card ────────────────────────────────────── */
+.node-detail {
+  position: absolute;
+  bottom: 24px;
+  right: 24px;
+  background: #161b22;
+  border: 1px solid #30363d;
+  border-radius: 8px;
+  padding: 16px;
+  min-width: 210px;
+  max-width: 280px;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.4);
+}
+
+.node-detail-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+.node-type-badge {
+  font-size: 10px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+  color: #8b949e;
+  background: #21262d;
+  padding: 2px 6px;
+  border-radius: 4px;
+}
+.close-btn {
+  background: none;
+  border: none;
+  color: #8b949e;
+  cursor: pointer;
+  font-size: 20px;
+  line-height: 1;
+  padding: 0 2px;
+}
+.close-btn:hover { color: #e1e4e8; }
+
+.node-label { font-size: 16px; margin-bottom: 4px; }
+.node-date { font-size: 11px; color: #8b949e; margin-bottom: 14px; }
+
+.delete-btn {
+  width: 100%;
+  padding: 6px 8px;
+  background: transparent;
+  border: 1px solid #f85149;
+  border-radius: 6px;
+  color: #f85149;
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 500;
+  transition: background 0.15s;
+}
+.delete-btn:hover { background: #1f0f0e; }
